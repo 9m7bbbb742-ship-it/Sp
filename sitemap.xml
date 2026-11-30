@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://spartagreekgrill.com/fr/</loc></url>
-<url><loc>https://spartagreekgrill.com/fr/menu/</loc></url>
-<url><loc>https://spartagreekgrill.com/fr/contact/</loc></url>
-<url><loc>https://spartagreekgrill.com/en/</loc></url>
-<url><loc>https://spartagreekgrill.com/en/menu/</loc></url>
-<url><loc>https://spartagreekgrill.com/en/contact/</loc></url>
+<url><loc>https://spartagreekgrill.com/</loc></url>
+<url><loc>https://spartagreekgrill.com/menu.html</loc></url>
+<url><loc>https://spartagreekgrill.com/contact.html</loc></url>
+<url><loc>https://spartagreekgrill.com/en.html</loc></url>
+<url><loc>https://spartagreekgrill.com/en-menu.html</loc></url>
+<url><loc>https://spartagreekgrill.com/en-contact.html</loc></url>
 </urlset>
